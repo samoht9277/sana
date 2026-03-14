@@ -109,8 +109,10 @@
             <true/>
             <key>isSegmented</key>
             <false/>
+            <key>PostNotification</key>
+            <string>com.samoht.sana.changed</string>
         </dict>
-        
+
         <!--  Glyph -->
         <dict>
             <key>cell</key>
@@ -215,8 +217,10 @@
             <true/>
             <key>isSegmented</key>
             <false/>
+            <key>PostNotification</key>
+            <string>com.samoht.sana.changed</string>
         </dict>
-        
+
         <!-- About and Footer -->
         <dict>
             <key>cell</key>
